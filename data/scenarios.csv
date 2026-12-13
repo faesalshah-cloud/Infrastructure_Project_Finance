@@ -1,0 +1,4 @@
+scenario,demand,tariff,capex,rate_shift
+downside,.85,.95,1.15,.02
+base,1,1,1,0
+upside,1.12,1.05,.95,-.01
