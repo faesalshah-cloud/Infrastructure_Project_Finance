@@ -1,9 +1,12 @@
 import streamlit as st
 from run import run
-st.set_page_config(page_title='Infrastructure Project Finance',layout='wide')
-st.title('Infrastructure Project Finance')
+st.set_page_config(page_title="Infrastructure Finance Studio", layout="wide", initial_sidebar_state="expanded")
+st.title("Infrastructure Finance Studio")
+st.sidebar.caption("Shah Finance Analytics | Portfolio demonstration")
+st.sidebar.markdown("[Source code](https://github.com/faesalshah-cloud/Infrastructure_Project_Finance)")
+st.sidebar.info("Synthetic data only. Not financial advice or a production client system.")
 st.caption('Illustrative projects | INR million | annual periods')
-@st.cache_data
+@st.cache_data(max_entries=1, show_spinner='Preparing financial datasets...')
 def load(): return run()
 r=load()
 sector=st.sidebar.selectbox('Sector',r['summary'].sector.unique())
