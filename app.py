@@ -2,7 +2,7 @@ import streamlit as st
 from run import run
 st.set_page_config(page_title="Infrastructure Finance Studio", layout="wide", initial_sidebar_state="expanded")
 st.title("Infrastructure Finance Studio")
-st.sidebar.caption("Shah Finance Analytics | Portfolio demonstration")
+st.sidebar.caption("Shah Faisal | Finance & Analytics | Portfolio demonstration")
 st.sidebar.markdown("[Source code](https://github.com/faesalshah-cloud/Infrastructure_Project_Finance)")
 st.sidebar.info("Synthetic data only. Not financial advice or a production client system.")
 st.caption('Illustrative projects | INR million | annual periods')
